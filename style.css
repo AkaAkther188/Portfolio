@@ -135,28 +135,75 @@ h2 {
   font-size: 0.8em;
   margin-right: 5px;
 }
+.project-link {
+  display: inline-block;
+  margin-top: 10px;
+  background: #00b4d8;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: background 0.3s ease;
+}
 
-/* ===== Contact ===== */
-.contact-container {
+.project-link:hover {
+  background: #0096c7;
+}
+
+/*  Contact Section  */
+#contact {
+  background: #fff;
+  padding: 80px 20px;
   text-align: center;
+}
+
+
+
+.contact-info {
+  
+  background: #f9f9f9;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
 }
 
 .contact-info p {
-  margin-bottom: 10px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #333;
 }
 
-.social-links a {
-  color: #00b4d8;
+.contact-info a {
+  color: #007bff;
   text-decoration: none;
-  font-weight: 500;
-  margin: 0 10px;
 }
 
-/* ===== Footer ===== */
-footer {
-  background: #222;
+/* GitHub link box like .project-link */
+
+
+.social-box a {
+  display: inline-block;
+  margin-top: 20px;
+  background: #00b4d8;
   color: #fff;
-  text-align: center;
-  padding: 20px;
-  margin-top: 40px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.3s ease;
 }
+
+.social-box a:hover {
+  background: #0096c7;
+}
+
+/* Responsive */
+@media (max-width: 1opx) {
+  .contact-container {
+    flex-direction: column;
+  }
+  
+ 
+}
+
